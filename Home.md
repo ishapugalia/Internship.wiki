@@ -1,10 +1,14 @@
-Welcome to the Internship wiki!
-## 21 FEB 2022
+> Welcome to the Internship wiki! :smile:
+## 21<sup>st</sup> FEB 2022
 ### Git Basic Commands
 * SSH key generation and adding to ssh agent
 * Adding and Pushing files to Repository
-### Markdown Language
+### Markdown Language [sheet](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 * Basic Syntax
+1. *Italic*
+2. **Bold**
 * Extended Syntax
-## 22 FEB 2022
+---
+## 22<sup>nd</sup> FEB 2022
+
 
