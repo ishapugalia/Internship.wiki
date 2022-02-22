@@ -4,5 +4,7 @@ Welcome to the Internship wiki!
 * SSH key generation and adding to ssh agent
 * Adding and Pushing files to Repository
 ### Markdown Language
+*Basic Syntax
+*Extended Syntax
 ## 22 FEB 2022
 
