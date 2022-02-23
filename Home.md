@@ -15,6 +15,7 @@
 ## 23<sup>nd</sup> FEB 2022
 ### 1. Rest API
 ### 2. JSON 
+### 3. Parsing
 * Syntax
 * Data Types
 
