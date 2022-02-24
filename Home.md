@@ -18,4 +18,5 @@
 ### 3. Parsing
 * Syntax
 * Data Types
+* Parsing
 
