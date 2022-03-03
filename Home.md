@@ -10,7 +10,7 @@
 * Extended Syntax
 ---
 ## 22<sup>nd</sup> FEB 2022
-### 1. OCR Engine
+### 1. Read about OCR Engine
 ---
 ## 23<sup>nd</sup> FEB 2022
 ### 1. Rest API
