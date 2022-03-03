@@ -4,3 +4,4 @@
 1. *Italic*
 2. **Bold**
 * Extended Syntax
+---
