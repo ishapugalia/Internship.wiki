@@ -7,5 +7,5 @@
 * KlearStack’s OCR
 * AWS Textract
 #### [Reference 1](https://research.aimultiple.com/ocr-accuracy/)
-[Reference 2](https://www.klearstack.com/5-best-ocr-softwares/)
+#### [Reference 2](https://www.klearstack.com/5-best-ocr-softwares/)
 ---
